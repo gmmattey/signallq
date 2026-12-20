@@ -64,7 +64,7 @@ Testes: PASS/FAIL/NÃO EXECUTADO — comandos
 Qualidade: PASS/FAIL/NÃO EXECUTADO
 Docs/contratos: PASS/FAIL/N/A
 Riscos: declarados / faltando
-Renan: PASSA/AJUSTA/BLOQUEIA/N/A
+Renan: PASSA/FIX/BLOCKER/N/A
 Camillo: OK/PENDENTE/N/A
 Rastreabilidade: PASS/FAIL
 

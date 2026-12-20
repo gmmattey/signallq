@@ -39,7 +39,7 @@ Antes de desenhar uma superfície nova, confirme com a direção de produto:
 - nível de detalhe técnico necessário;
 - o que acontece quando a evidência é incompleta.
 
-Marcelo decide direção de produto; Priscila define jornada, estados e visual; Camillo implementa Compose e valida a semântica de diagnóstico quando a UI representa evidência ou classificação; Renan revisa qualidade. Mudança sistêmica segue o gate do Camillo.
+Lucas decide direção de produto; Davi define jornada, estados e visual; Camillo implementa Compose e valida a semântica de diagnóstico quando a UI representa evidência ou classificação; Renan revisa qualidade. Mudança sistêmica segue o gate do Camillo.
 
 ## Artefatos
 

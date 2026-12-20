@@ -181,19 +181,19 @@ Quando Android + Web + Admin consomem o mesmo endpoint:
 
 ### 4.1 Responsáveis
 
-Squad ativo (ver `AGENTS.md`): Marcelo (produto e aceite), Priscila (UX/UI e Design System), Camillo (engenharia e arquitetura) e Renan (QA). Design, growth e telemetria seguem como skills invocáveis.
+Squad ativo (ver `AGENTS.md`): Lucas (produto e aceite), Davi (UX/UI e Design System), Camillo (engenharia e arquitetura) e Renan (QA). Design, growth e telemetria seguem como skills invocáveis.
 
 | Tipo | Cria | Mantém | Revisa |
 |---|---|---|---|
 | Técnico | Camillo | Camillo | Renan |
-| Funcional | Marcelo | Marcelo | Renan |
-| Design System | Priscila | Priscila | Renan |
-| Decisão (`docs/DECISOES.md`) | Marcelo/Camillo | Marcelo/Camillo | Renan |
+| Funcional | Lucas | Lucas | Renan |
+| Design System | Davi | Davi | Renan |
+| Decisão (`docs/DECISOES.md`) | Lucas/Camillo | Lucas/Camillo | Renan |
 | Runbook | Camillo | Camillo | Renan |
 
 Notas por tipo:
 
-- **Funcional** — checagem de design invocando `/design-check` (arquivo/tela) ou `/auditar-ux` (auditoria profunda multi-tela); Priscila especifica a experiência e Marcelo decide direção.
+- **Funcional** — checagem de design invocando `/design-check` (arquivo/tela) ou `/auditar-ux` (auditoria profunda multi-tela); Davi especifica a experiência e Lucas decide direção.
 - **Runbook** — checagem de dados/telemetria invocando `/analytics-spec` quando aplicável (evento novo, mudança de propriedade, propriedade sensível).
 
 ### 4.2 Aprovação
@@ -308,7 +308,7 @@ Quando `signallq` + `signallq-web` + `buildea-admin` compartilham:
 
 **Pode desviar desta política se:**
 
-1. Aprovação explícita de Marcelo ou do Luiz (exceção de negócio)
+1. Aprovação explícita de Lucas ou do Luiz (exceção de negócio)
 2. Situação de emergência/incidente (fixar depois)
 3. Documentação em transição (máximo 2 sprints em `draft`)
 

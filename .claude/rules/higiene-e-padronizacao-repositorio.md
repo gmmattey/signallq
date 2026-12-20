@@ -4,7 +4,7 @@
 - **Última validação:** 2026-10-04 (§5 de módulos alinhada a `android/settings.gradle.kts`; regra de páginas de feature em §10; demais seções validadas em 2026-08-19)
 - **Fonte de verdade:** este arquivo (`.claude/rules/higiene-e-padronizacao-repositorio.md`) — não duplicar em `docs/`, `AGENTS.md`, mirrors ou docs de módulo
 - **Escopo:** repositório `buildea-labs/signallq` (monorepo SignallQ) inteiro — Android, Admin, Cloudflare, docs
-- **Responsável:** Marcelo (dono do processo). Esta regra se aplica a todos os agentes autorizados e aplicáveis ao repositório, conforme a governança canônica em ../ai-governance, e a qualquer sessão humana no repo.
+- **Responsável:** Lucas (dono do processo). Esta regra se aplica a todos os agentes autorizados e aplicáveis ao repositório, conforme a governança canônica em ../ai-governance, e a qualquer sessão humana no repo.
 
 Declarada como obrigatória no `AGENTS.md` deste repositório (seção "Regras operacionais
 obrigatórias") e referenciada pelos perfis dos agentes canônicos aplicáveis ao repositório. Não

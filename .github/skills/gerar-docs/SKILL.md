@@ -49,6 +49,6 @@ Verifique links relativos, referências a arquivo/seção e termos aposentados.
 
 ## Responsabilidades
 
-Marcelo normalmente valida documento de produto; Priscila, design system e UX; Camillo documenta Android, diagnóstico, Workers, contratos e arquitetura sistêmica; Renan revisa documentação de risco/release quando necessário.
+Lucas normalmente valida documento de produto; Davi, design system e UX; Camillo documenta Android, diagnóstico, Workers, contratos e arquitetura sistêmica; Renan revisa documentação de risco/release quando necessário.
 
 A skill é procedimento, não persona, e não define modelo de IA.

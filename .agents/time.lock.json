@@ -1,0 +1,27 @@
+{
+  "arquivos": {
+    ".claude/agents/caio.md": "1f84abfc978f92a5",
+    ".codex/agents/caio.toml": "15028c8d73fcc788",
+    ".agents/agents/caio.md": "cb9d15b235f14cd5",
+    ".claude/agents/camillo.md": "562ca220417a6dea",
+    ".codex/agents/camillo.toml": "211b6c20dc7998e7",
+    ".agents/agents/camillo.md": "d74459c14bed8bfb",
+    ".claude/agents/davi.md": "9ab97389b7771b5d",
+    ".codex/agents/davi.toml": "748214ae59adf814",
+    ".agents/agents/davi.md": "781f9df51f3910b3",
+    ".claude/agents/gui.md": "628713b48db65f39",
+    ".codex/agents/gui.toml": "dec8f5cc26a27c4c",
+    ".agents/agents/gui.md": "27de1fd99158cf2f",
+    ".claude/agents/lucas.md": "33659676e2d5eba3",
+    ".codex/agents/lucas.toml": "558e7b859b4fa873",
+    ".agents/agents/lucas.md": "7ac836ddff887ceb",
+    ".claude/agents/mateus.md": "36fe9c5552e3c116",
+    ".codex/agents/mateus.toml": "763f274e8baccf4b",
+    ".agents/agents/mateus.md": "018152ae8d3e1a2c",
+    ".claude/agents/renan.md": "cb60f8b692c7fc31",
+    ".codex/agents/renan.toml": "1bebce14a7315428",
+    ".agents/agents/renan.md": "d632fd73d076a659",
+    ".agents/TIME.md": "5ba5b60c7e6509a7",
+    ".agents/handoffs/_template.md": "69adbc736611d894"
+  }
+}

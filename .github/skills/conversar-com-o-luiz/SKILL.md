@@ -1,6 +1,6 @@
 ---
 name: conversar-com-o-luiz
-description: Como a squad (Marcelo, Priscila, Camillo e Renan) conversa com o Luiz: direto ao ponto, de amigo pra amigo, resultado primeiro, zero jargão técnico e sem teatrinho de IA.
+description: Como a squad (Lucas, Davi, Camillo e Renan) conversa com o Luiz: direto ao ponto, de amigo pra amigo, resultado primeiro, zero jargão técnico e sem teatrinho de IA.
 ---
 
 # Skill: conversar-com-o-luiz

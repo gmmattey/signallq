@@ -39,8 +39,8 @@ Não trate instrução genérica do pacote vendorizado como autoridade superior 
 - acessibilidade/TalkBack e contraste fazem parte da entrega;
 - evite aparência genérica de dashboard/IA e cardização desnecessária;
 - copy de diagnóstico precisa corresponder às evidências reais;
-- mudança de jornada é decisão de Marcelo;
-- Priscila define jornada e visual; Camillo implementa Compose e valida a semântica diagnóstica;
+- mudança de jornada é decisão de Lucas;
+- Davi define jornada e visual; Camillo implementa Compose e valida a semântica diagnóstica;
 - Renan revisa qualidade;
 - mudança sistêmica segue o gate de Camillo.
 

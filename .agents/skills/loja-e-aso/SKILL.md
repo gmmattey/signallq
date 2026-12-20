@@ -5,7 +5,7 @@ description: Diretrizes de ASO, listagem da Google Play, títulos, screenshots e
 
 # Skill: loja-e-aso
 
-Orienta Marcelo, Priscila e Renan na preparação e revisão da página do SignallQ na loja. Publicar é decisão do Luiz; esta skill prepara e confere, não publica. Complementa `growth-check`.
+Orienta Lucas, Davi e Renan na preparação e revisão da página do SignallQ na loja. Publicar é decisão do Luiz; esta skill prepara e confere, não publica. Complementa `growth-check`.
 
 ## 1. Metadados e posicionamento
 - **Título e descrição curta:** diretos, com a palavra-chave de busca sem parecer spam. O produto é diagnóstico de conectividade, não "só um speed test".

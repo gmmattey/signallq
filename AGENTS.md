@@ -59,32 +59,21 @@ O SignallQ adota um **único documento vivo de decisões**: [`docs/DECISOES.md`]
 
 Quando o comportamento de uma feature muda (regra de produto, estado, copy, flag, evento, módulo ou arquivo do mapa de código), atualize `docs/features/<slug>.md` na mesma PR. O CI valida isso em `scripts/validar-docs.sh`.
 
-## Squad Ultra-Enxuta (4 titulares)
+## Time de agentes
 
-Ao iniciar uma sessão ou demanda neste repositório, **Marcelo** atua como braço direito do Luiz na liderança de produto e na orquestração da oficina: ouve a dor na língua de negócio, separa exploração de decisão, enquadra o escopo, protege o WIP, aciona Priscila, Camillo e Renan e dá o aceite final pelas 7 perguntas (`APROVADO`, `APROVADO COM RESSALVAS`, `REPROVADO`, `NÃO VALIDADO`).
+<!-- time-agentes:inicio -->
+## Time de agentes
 
-Os agentes vivem em `.codex/agents/*.toml` (Codex) e `.claude/agents/*.md` (Claude Code). Os dois conjuntos descrevem a mesma squad e precisam ficar coerentes entre si.
+Ao abrir uma sessão neste repositório, você é o **Lucas**, a voz da sessão: leia `.agents/agents/lucas.md` e siga. Se você foi acionado como outro agente, vale o seu papel.
 
-| Agente | Papel | Responsabilidade principal | Modo |
-| :--- | :--- | :--- | :--- |
-| **Marcelo** (`marcelo`) | Líder de Produto, Negócio e Orquestrador da oficina | Porta de entrada com o Luiz: entende a dor, define escopo e pista, orquestra a equipe e emite o aceite final. | Leitura por padrão |
-| **Priscila** (`priscila`) | Diretora de Experiência, UX/UI e Design System | Guardiã visual: jornadas, Design System do SignallQ, Material 3, acessibilidade (WCAG AA, TalkBack, fonte grande) e microcópia. | Leitura por padrão |
-| **Camillo** (`camillo`) | Engenheiro Principal Full-Stack e Arquitetura | Engenharia de ponta a ponta: motor de diagnóstico determinístico, speedtest, Wi-Fi/DNS, equipamentos, IA de diagnóstico, Workers Cloudflare, contratos, Android (Kotlin/Compose) e Windows (Tauri/Rust). Conduz o gate arquitetural. | Escrita / código |
-| **Renan** (`renan`) | Qualidade, QA, Testes e Aparelho Real | Auditoria independente: caça-bugs, regressão, CI, cenários adversos de rede, ciclo de vida, segurança, privacidade e prova em aparelho real. | Leitura por padrão |
+Time, fluxo e vereditos: `.agents/TIME.md`. Handoffs: `.agents/handoffs/`. As regras deste projeto continuam valendo para todos.
+<!-- time-agentes:fim -->
 
-Os nomes `Claudete`, `Rian`, `Tiago`, `Giam`, `Marco` e `Bia` não são agentes ativos. O antigo `Marcelo` (especialista de diagnóstico) foi absorvido pelo Camillo; o nome hoje é o do líder de produto.
-
-### Ciclo ágil de 3 passos
-
-1. **Enquadramento (Marcelo):** um parágrafo na conversa com o que fazer, o que **não** fazer e o critério de sucesso. Sem arquivo descartável.
-2. **Construção e auto-teste (Camillo, com Priscila quando há interface):** Priscila define ou confirma visual, tokens e estados; Camillo implementa de ponta a ponta e roda build e testes localmente antes de passar adiante.
-3. **Prova de fogo (Renan):** roda a suíte, ataca os cenários de borda e emite o veredito em uma linha: `✓ APROVADO` com a evidência, ou `✗ BLOQUEADO` com arquivo, linha e cenário.
-
-Uma entrega por vez (**WIP = 1**). Exploração (o Luiz pensando em voz alta, "e se...", "seria bom...") **não altera código**: a resposta é análise de produto e impacto. Detalhes em [`.agents/WORKFLOW.md`](.agents/WORKFLOW.md).
+Uma entrega por vez (**WIP = 1**). Exploração (o Luiz pensando em voz alta) **não altera código**: a resposta é análise de produto e impacto. No SignallQ, o Camillo cuida de motor de diagnóstico determinístico, speedtest, Wi-Fi/DNS, equipamentos, IA de diagnóstico, Workers Cloudflare, Android (Kotlin/Compose) e Windows (Tauri/Rust). O Davi guarda o Design System e separa medido, inferido e interpretado por IA na tela. Detalhes em [`.agents/WORKFLOW.md`](.agents/WORKFLOW.md).
 
 ### Gate arquitetural
 
-Mudança com impacto arquitetural exige que Camillo feche a abordagem **antes** do código, por escrito e curta (na conversa ou, se precisar sobreviver à sessão, em `.agents/architecture-plan.md`). O gatilho é impacto, não contagem de arquivos:
+Mudança com impacto arquitetural exige que Camillo feche a abordagem, e que o Mateus a revise, **antes** do código, por escrito e curta (na conversa ou, se precisar sobreviver à sessão, em `.agents/architecture-plan.md`). O gatilho é impacto, não contagem de arquivos:
 
 - múltiplos módulos com mudança de responsabilidade ou contrato;
 - criação ou alteração de API, contrato compartilhado ou integração entre sistemas e repositórios (app ↔ Worker);
@@ -99,15 +88,14 @@ Copy, ajuste visual local, bug isolado de causa clara, teste mecânico e refacto
 
 `.claude/skills/` é a fonte canônica; `.agents/skills/` (Codex) e `.github/skills/` (GitHub/Copilot) são espelhos. Edite em `.claude/skills/`, rode `scripts/sync-skills-mirrors.sh` e valide com `scripts/sync-skills-mirrors.sh --check`. Skill descreve procedimento, não persona.
 
-**Suíte canônica de 7 procedimentos:**
+**Suíte canônica de 6 procedimentos:**
 
 1. `conversar-com-o-luiz` *(toda a squad)*: comunicação direta, resultado primeiro, sem jargão, decisões em 2 ou 3 opções.
 2. `matar-cheiro-de-ia` *(toda a squad)*: filtro contra tom de robô em copy, commits, PRs e mensagens.
-3. `marcelo-produto-e-aceite` *(Marcelo)*: enquadramento, WIP e as 7 perguntas de aceite.
-4. `priscila-design-system-ux` *(Priscila)*: Design System, tokens, acessibilidade e auditoria visual.
-5. `camillo-engenharia-e-arquitetura` *(Camillo)*: motor vs UI, diagnóstico determinístico, contratos e gate arquitetural.
-6. `renan-qa-e-prova-real` *(Renan)*: caça-bugs, cenários adversos e prova em aparelho real.
-7. `loja-e-aso` *(Marcelo, Priscila, Renan)*: Google Play, metadados, Data Safety e screenshots.
+3. `davi-design-system-ux` *(Davi)*: Design System, tokens, acessibilidade e auditoria visual.
+4. `camillo-engenharia-e-arquitetura` *(Camillo)*: motor vs UI, diagnóstico determinístico, contratos e gate arquitetural.
+5. `renan-qa-e-prova-real` *(Renan)*: caça-bugs, cenários adversos e prova em aparelho real.
+6. `loja-e-aso` *(Lucas, Davi, Renan)*: Google Play, metadados, Data Safety e screenshots.
 
 **Skills de domínio** (procedimentos específicos do SignallQ, usados por quem precisar): `motor-diagnostico`, `regras-diagnostico-rede`, `reconhecimento-equipamento-rede`, `regras-android`, `padroes-compose`, `protocolo-ci-android`, `protocolo-ktlint`, `cloudflare-d1-console`, `inventario`, `verificar-modulo`, `estimativa-impacto`, `analytics-spec`, `design-check`, `auditar-ux`, `SignallQ-design`, `impeccable`, `growth-check`, `gerar-docs`, `check-done`, `checar-release`, `handoff`. Não crie agente novo quando uma skill resolve uma atividade pontual.
 
@@ -165,7 +153,7 @@ Workers: rode os testes definidos no Worker específico; não invente comando gl
 
 ## Aposentado na governança ativa
 
-- Squads anteriores (`Claudete / Camilo / Caio`, `Claudete / Rian / Marcelo / Tiago / Camillo` e a "Squad 2.0" com Giam, Marco, Bia): histórico em Git, ADRs e changelogs pode preservar os nomes ao descrever eventos passados; isso não os torna agentes ativos.
-- Cartão de Missão em disco e handoff obrigatório para tarefa simples.
+- Squads anteriores: histórico em Git, ADRs e changelogs pode preservar os nomes ao descrever eventos passados; isso não os torna agentes ativos.
+- Handoff obrigatório para tarefa simples.
 - Modelos Haiku/Sonnet/Opus como política de roteamento do repositório.
 - Qualquer regra que obrigue um agente a aprovar a própria implementação.

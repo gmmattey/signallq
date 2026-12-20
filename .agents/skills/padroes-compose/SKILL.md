@@ -49,4 +49,4 @@ Use tokens do SignallQ; não hardcode cor/tipografia por conveniência. Rode `de
 
 ## Responsabilidades
 
-Camillo normalmente aplica esta skill na implementação Android, com Priscila definindo os estados da tela. Renan revisa regressão/lifecycle. A skill em si não pertence a um agente nem define modelo de IA.
+Camillo normalmente aplica esta skill na implementação Android, com Davi definindo os estados da tela. Renan revisa regressão/lifecycle. A skill em si não pertence a um agente nem define modelo de IA.

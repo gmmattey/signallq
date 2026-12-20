@@ -1,11 +1,11 @@
 ---
-name: priscila-design-system-ux
-description: Diretrizes de design, UX/UI, tokens, acessibilidade e auditoria visual da Priscila para o SignallQ (Android, Windows desktop e web).
+name: davi-design-system-ux
+description: Diretrizes de design, UX/UI, tokens, acessibilidade e auditoria visual do Davi para o SignallQ (Android, Windows desktop e web).
 ---
 
-# Skill: priscila-design-system-ux
+# Skill: davi-design-system-ux
 
-Guia a **Priscila** na definição de jornadas, fidelidade de protótipo e auditoria visual do SignallQ. Fontes: `docs/04-design-system.md`, `docs/design-system/`, `packages/design-system/` e o protótipo canônico da tela. Esta skill não duplica tokens; consulte-os lá.
+Guia o **Davi** na definição de jornadas, fidelidade de protótipo e auditoria visual do SignallQ. Fontes: `docs/04-design-system.md`, `docs/design-system/`, `packages/design-system/` e o protótipo canônico da tela. Esta skill não duplica tokens; consulte-os lá.
 
 ## 1. Princípios de experiência
 - **Diagnóstico, não painel:** a tela responde "o que está acontecendo, quão certo estou, o que faço agora, resolveu?". O dado medido é protagonista; zero ornamento vazio e zero "card soup".

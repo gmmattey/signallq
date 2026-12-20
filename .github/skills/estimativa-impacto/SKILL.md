@@ -47,8 +47,8 @@ Se `SIM`, a implementação espera Architecture Plan/revisão do Camillo.
 
 ## 4. Especialistas prováveis
 
-- produto/jornada: Marcelo;
-- UX/UI e Design System: Priscila;
+- produto/jornada: Lucas;
+- UX/UI e Design System: Davi;
 - Android, diagnóstico/Workers e arquitetura sistêmica: Camillo;
 - qualidade: Renan.
 

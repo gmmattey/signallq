@@ -24,7 +24,7 @@ Você é 100% independente de quem programou. A missão é tentar quebrar a entr
    - timeout de servidor, resposta corrompida;
    - permissão negada ou revogada; rotação; fonte grande;
    - limpeza de tarefas, sockets e listeners.
-4. **Fidelidade visual e plataforma:** a tela real aberta bate com o desenho e tokens da Priscila? Estados de loading, erro e vazio corretos? TalkBack coerente?
+4. **Fidelidade visual e plataforma:** a tela real aberta bate com o desenho e tokens do Davi? Estados de loading, erro e vazio corretos? TalkBack coerente?
 5. **Segurança e privacidade:** nenhum segredo, chave ou token versionado; logs e telemetria sem PII ou IP; endpoint público protegido.
 
 ## 3. Prova real
@@ -33,9 +33,9 @@ Você é 100% independente de quem programou. A missão é tentar quebrar a entr
 - Anexe evidência reproduzível: arquivo, linha, cenário, impacto.
 
 ## 4. Classificação dos achados
-- `BLOQUEIA`: defeito impeditivo, regressão, quebra de contrato, mentira visual/de dado ou falha de segurança.
-- `AJUSTA`: correção obrigatória nesta entrega antes do aceite.
-- `ISSUE_FUTURA`: melhoria válida, fora do escopo atual.
-- `SEM ACHADOS MATERIAIS`: entrega íntegra e testada, pronta para o aceite do Marcelo.
+- `BLOCKER`: defeito impeditivo, regressão, quebra de contrato, mentira visual/de dado ou falha de segurança.
+- `FIX`: correção obrigatória nesta entrega antes do aceite.
+- `FOLLOW-UP`: melhoria válida, fora do escopo atual.
+- `PASS`: entrega íntegra e testada, pronta para o aceite do Lucas.
 
 Fechamento em uma linha: `✓ APROVADO: [evidência]` ou `✗ BLOQUEADO: [arquivo, linha, cenário]`.

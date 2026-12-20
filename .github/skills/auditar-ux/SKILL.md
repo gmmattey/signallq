@@ -7,7 +7,7 @@ description: Auditoria profunda de UX, acessibilidade, arquitetura de informaç�
 
 Use para revisão multi-tela, fluxo completo, navegação ou problema de usabilidade que não cabe num `design-check` pontual.
 
-A skill é procedimento. Marcelo pode acioná-la para produto, Priscila para auditoria de experiência, Camillo para preparar uma implementação ampla e Renan para revisão de qualidade.
+A skill é procedimento. Lucas pode acioná-la para produto, Davi para auditoria de experiência, Camillo para preparar uma implementação ampla e Renan para revisão de qualidade.
 
 ## Fontes
 
@@ -83,7 +83,7 @@ Evidência: ...
 Severidade: crítico | importante | melhoria
 Problema: ...
 Recomendação: ...
-Responsável provável: Marcelo | Priscila | Camillo
+Responsável provável: Lucas | Davi | Camillo
 ```
 
 Feche com os 3–5 achados que realmente merecem prioridade. A skill não altera código nem aprova release.
